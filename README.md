@@ -1,3 +1,20 @@
+> **This repository is the StartEditor fork of TurboWarp's `scratch-render`.**
+>
+> StartEditor is a Scratch mod built on TurboWarp. This fork carries StartEditor's
+> changes to the stage renderer — WebGL sprites and effects.
+>
+> It is consumed by [`StartEditor`](https://github.com/stellar-3976500662/StartEditor) as a git submodule.
+>
+> | | |
+> | --- | --- |
+> | Upstream | https://github.com/TurboWarp/scratch-render |
+> | License | MPL-2.0 (unchanged from upstream) |
+> | Changes | on top of upstream, kept minimal and reviewable |
+>
+> Everything below is the upstream README, kept as-is.
+
+---
+
 # TurboWarp/scratch-render
 
 scratch-render modified for use in [TurboWarp](https://turbowarp.org/). We've optimized some operations and added a lot of options.
